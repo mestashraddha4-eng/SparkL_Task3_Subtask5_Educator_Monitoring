@@ -2,7 +2,7 @@ SHISUI | PROJECT SPARKL
 TASK 3 – SUBTASK 5: TEST THE RECORD JOURNEY
 
 Contents
-- SparkL_Task3_Subtask5_Record_Journey.html: unified student-record journey prototype.
+- SparkL_Task3_Subtask5_Record_Journey.html: unified student-record journey prototype..
 - data/students.json: carried-forward simulated sample dataset (unchanged).
 - data/educators.json: separate fictional educator-monitoring sample collection for layout testing only.
 
