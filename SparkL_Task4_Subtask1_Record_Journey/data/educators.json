@@ -1,0 +1,40 @@
+{
+  "record_type": "educator_monitoring_demo",
+  "data_status": "SIMULATED_LAYOUT_DATA_ONLY_NOT_SPARKL_RESULTS",
+  "fields": [
+    "educator_attendance",
+    "language_proficiency",
+    "teaching_creativity",
+    "quality_of_documentation",
+    "achievement_of_learning_targets"
+  ],
+  "records": [
+    {
+      "educator_id": "EDU-SIM-001",
+      "academic_year": "2026-27 (Illustrative)",
+      "educator_attendance": "Example: 18 / 20 sessions",
+      "language_proficiency": "Example: Kannada – developing; English – introductory",
+      "teaching_creativity": "Example: Uses varied group activities",
+      "quality_of_documentation": "Example: Sample notes recorded consistently",
+      "achievement_of_learning_targets": "Example: 3 of 5 illustrative targets marked for review"
+    },
+    {
+      "educator_id": "EDU-SIM-002",
+      "academic_year": "2026-27 (Illustrative)",
+      "educator_attendance": "Example: 19 / 20 sessions",
+      "language_proficiency": "Example: Kannada – proficient; English – developing",
+      "teaching_creativity": "Example: Uses stories and visual activities",
+      "quality_of_documentation": "Example: Sample records need completion",
+      "achievement_of_learning_targets": "Example: 4 of 5 illustrative targets marked for review"
+    },
+    {
+      "educator_id": "EDU-SIM-003",
+      "academic_year": "2025-26 (Illustrative)",
+      "educator_attendance": "Example: Not entered",
+      "language_proficiency": "Example: Not entered",
+      "teaching_creativity": "Example: Not entered",
+      "quality_of_documentation": "Example: Not entered",
+      "achievement_of_learning_targets": "Example: Not entered"
+    }
+  ]
+}
